@@ -1,0 +1,20 @@
+# Secrets (NEVER commit your Gemini API key)
+.env
+.env.*
+!.env.example
+
+# Python virtual environment & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local ChromaDB storage (rebuilt by running index.py)
+chroma_db/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+
+# OS / editor clutter
+.vscode/
+.DS_Store
