@@ -2,6 +2,7 @@ import streamlit as st
 import chromadb
 from dotenv import load_dotenv
 from google import genai
+import time
 
 # 1. Load Gemini API key from .env and initialize the Gemini Client
 load_dotenv()
@@ -40,14 +41,15 @@ if collection.count() == 0:
 query = st.text_input("Enter symptoms or a medical question:")
 
 if query:
-    with st.spinner("Searching local database and generating report..."):
-        # A. Semantic search in local ChromaDB
+    t0 = time.perf_counter()
+    with st.status("Running RAG pipeline...", expanded=True) as status:
+        st.write("Searching local ChromaDB...")
         results = collection.query(query_texts=[query], n_results=3)
         retrieved_docs = results["documents"][0]
         retrieved_sources = [m.get("source", "Unknown") for m in results["metadatas"][0]]
         retrieved_distances = results["distances"][0]
+        t_retrieval = time.perf_counter() - t0
 
-        # B. Filter out weak matches using the distance threshold
         relevant_chunks = [
             (src, txt, dist)
             for src, txt, dist in zip(retrieved_sources, retrieved_docs, retrieved_distances)
@@ -55,10 +57,16 @@ if query:
         ]
 
         if not relevant_chunks:
-            st.subheader("Generated Report")
-            st.write("I do not have enough information in my database to answer this.")
+            status.update(
+                label=f"No chunks passed threshold (retrieval took {t_retrieval:.2f}s)",
+                state="complete",
+            )
+            report_text = "I do not have enough information in my database to answer this."
         else:
-            # C. Build strict grounding & citation prompt
+            st.write(
+                f"Retrieved {len(relevant_chunks)} relevant chunk(s) in {t_retrieval:.2f}s. "
+                "Calling Gemini..."
+            )
             context = "\n\n".join(
                 [f"[{src}]: {txt}" for src, txt, _ in relevant_chunks]
             )
@@ -73,19 +81,30 @@ Context:
 User Query: {query}
 Structured Report:"""
 
-            # D. Generate report via Gemini 4 Hydrogen (Interactions API)
-            interaction = ai_client.interactions.create(
-                model="gemini-4-hydrogen",
-                input=prompt
-            )
+            t1 = time.perf_counter()
+            try:
+                interaction = ai_client.interactions.create(
+                    model="gemini-4-hydrogen",
+                    input=prompt,
+                )
+                report_text = interaction.output_text
+                t_llm = time.perf_counter() - t1
+                status.update(
+                    label=f"Done (retrieval: {t_retrieval:.2f}s | Gemini: {t_llm:.2f}s)",
+                    state="complete",
+                )
+            except Exception as e:
+                status.update(label="Gemini API call failed", state="error")
+                report_text = None
+                st.error(f"API error: {e}")
 
-            st.subheader("Generated Report")
-            st.write(interaction.output_text)
+    if report_text:
+        st.subheader("Generated Report")
+        st.write(report_text)
 
-    # E. Always show retrieved chunks + distance scores so you can tune the threshold
     with st.expander("View Retrieved Database Sources & Distance Scores"):
         for src, txt, dist in zip(retrieved_sources, retrieved_docs, retrieved_distances):
-            status = "✅ Passed threshold" if dist <= DISTANCE_THRESHOLD else "❌ Filtered out"
-            st.markdown(f"**{src}** — Distance: `{dist:.3f}` ({status})")
+            chunk_status = "✅ Passed threshold" if dist <= DISTANCE_THRESHOLD else "❌ Filtered out"
+            st.markdown(f"**{src}** — Distance: `{dist:.3f}` ({chunk_status})")
             st.write(txt)
             st.divider()
