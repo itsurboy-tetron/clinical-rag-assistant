@@ -9,7 +9,7 @@ load_dotenv()
 
 DB_PATH = "./chroma_db"
 COLLECTION_NAME = "medical_docs"
-DISTANCE_THRESHOLD = 1.3  # Lower = closer match; tune after inspecting scores
+DISTANCE_THRESHOLD = 1.2  # Lower = closer match; tune after inspecting scores
 
 
 # 2. Cache clients so Streamlit reuses them across reruns
