@@ -1,0 +1,189 @@
+{
+  "mode": "hybrid_rrf_doc_only",
+  "collection": "medical_docs",
+  "indexed_chunks": 879,
+  "n_in_corpus": 20,
+  "n_out_of_corpus": 6,
+  "default_threshold": 1.2,
+  "rrf_k": 60,
+  "candidate_k": 20,
+  "include_source_in_bm25": false,
+  "metrics": {
+    "hit_at_1": 0.35,
+    "hit_at_3": 0.6,
+    "hit_at_5": 0.7,
+    "mrr": 0.5,
+    "avg_latency_ms": 193.28,
+    "p95_latency_ms": 201.75,
+    "in_corpus_dist_mean": 0.719,
+    "in_corpus_dist_max": 1.05,
+    "ooc_dist_min": 1.306,
+    "ooc_dist_mean": 1.558
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.8,
+      "in_pass_rate": 0.65,
+      "gated_hit3": 0.35,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 0.825
+    },
+    {
+      "threshold": 0.9,
+      "in_pass_rate": 0.8,
+      "gated_hit3": 0.4,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 0.9
+    },
+    {
+      "threshold": 1.0,
+      "in_pass_rate": 0.9,
+      "gated_hit3": 0.5,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 0.95
+    },
+    {
+      "threshold": 1.1,
+      "in_pass_rate": 1.0,
+      "gated_hit3": 0.6,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 1.0
+    },
+    {
+      "threshold": 1.2,
+      "in_pass_rate": 1.0,
+      "gated_hit3": 0.6,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 1.0
+    },
+    {
+      "threshold": 1.3,
+      "in_pass_rate": 1.0,
+      "gated_hit3": 0.6,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 1.0
+    },
+    {
+      "threshold": 1.4,
+      "in_pass_rate": 1.0,
+      "gated_hit3": 0.6,
+      "ooc_refusal_rate": 0.8333,
+      "balanced_accuracy": 0.9167
+    }
+  ],
+  "misses_top3": [
+    {
+      "query": "why do people develop chronic fatigue syndrome",
+      "expected_source": "MedQuAD (causes) - What causes Chronic Fatigue Syndrome (CFS) ?",
+      "rank": null,
+      "top1_distance": 0.5768551826477051,
+      "matched_dense_dist": null,
+      "matched_dense_rank": null,
+      "matched_bm25_rank": null,
+      "top1_source": "MedQuAD (information) - What is (are) Chronic Fatigue Syndrome (CFS) ?",
+      "top1_rrf_score": 0.032522,
+      "top1_dense_rank": 1,
+      "top1_bm25_rank": 2,
+      "latency_ms": 189.16629999876022
+    },
+    {
+      "query": "intestinal roundworm infection overview",
+      "expected_source": "MedQuAD (information) - What is (are) Parasites - Ascariasis ?",
+      "rank": null,
+      "top1_distance": 0.7035242915153503,
+      "matched_dense_dist": null,
+      "matched_dense_rank": null,
+      "matched_bm25_rank": null,
+      "top1_source": "MedQuAD (information) - What is (are) Parasites - Trichuriasis (also known as Whipworm Infecti",
+      "top1_rrf_score": 0.031746,
+      "top1_dense_rank": 3,
+      "top1_bm25_rank": 3,
+      "latency_ms": 194.97549999505281
+    },
+    {
+      "query": "poisoning from eating contaminated shellfish or reef fish",
+      "expected_source": "MedQuAD (information) - what are marine toxins?",
+      "rank": null,
+      "top1_distance": 0.6116005182266235,
+      "matched_dense_dist": null,
+      "matched_dense_rank": null,
+      "matched_bm25_rank": null,
+      "top1_source": "MedQuAD (treatment) - how can these diseases be treated for Marine Toxins ?",
+      "top1_rrf_score": 0.032522,
+      "top1_dense_rank": 2,
+      "top1_bm25_rank": 1,
+      "latency_ms": 192.87439994513988
+    },
+    {
+      "query": "preventing African eye worm bites",
+      "expected_source": "MedQuAD (prevention) - How to prevent Parasites - Loiasis ?",
+      "rank": null,
+      "top1_distance": 0.8898548483848572,
+      "matched_dense_dist": null,
+      "matched_dense_rank": null,
+      "matched_bm25_rank": null,
+      "top1_source": "MedQuAD (prevention) - How to prevent Parasites - African Trypanosomiasis (also known as Slee",
+      "top1_rrf_score": 0.03055,
+      "top1_dense_rank": 7,
+      "top1_bm25_rank": 4,
+      "latency_ms": 193.35799990221858
+    },
+    {
+      "query": "hospital hygiene precautions to stop VRE transmission",
+      "expected_source": "MedQuAD (prevention) - how can patients prevent the spread of vancomycin-resistant enterococc",
+      "rank": 4,
+      "top1_distance": 0.6400117874145508,
+      "matched_dense_dist": 0.7181284427642822,
+      "matched_dense_rank": 5,
+      "matched_bm25_rank": 13,
+      "top1_source": "MedQuAD (information) - What is (are)  ?",
+      "top1_rrf_score": 0.031545,
+      "top1_dense_rank": 1,
+      "top1_bm25_rank": 6,
+      "latency_ms": 186.21660000644624
+    },
+    {
+      "query": "can IBM muscle weakness be cured or managed",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Inclusion Body Myositis ?",
+      "rank": null,
+      "top1_distance": 0.6776534914970398,
+      "matched_dense_dist": null,
+      "matched_dense_rank": null,
+      "matched_bm25_rank": null,
+      "top1_source": "MedQuAD (information) - What is (are) Inclusion Body Myositis ?",
+      "top1_rrf_score": 0.032787,
+      "top1_dense_rank": 1,
+      "top1_bm25_rank": 1,
+      "latency_ms": 190.21950010210276
+    },
+    {
+      "query": "antibiotic therapy for Nocardia bacterial infection",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Nocardiosis ?",
+      "rank": 4,
+      "top1_distance": 0.8124439120292664,
+      "matched_dense_dist": 0.8124439120292664,
+      "matched_dense_rank": 1,
+      "matched_bm25_rank": null,
+      "top1_source": "MedQuAD (treatment) - What are the treatments for Parasites - Cyclosporiasis (Cyclospora Inf",
+      "top1_rrf_score": 0.030092,
+      "top1_dense_rank": 13,
+      "top1_bm25_rank": 1,
+      "latency_ms": 190.39949984289706
+    },
+    {
+      "query": "medications used to treat sandfly leishmania infection",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Parasites - Leishmaniasis ?",
+      "rank": null,
+      "top1_distance": 0.679911196231842,
+      "matched_dense_dist": null,
+      "matched_dense_rank": null,
+      "matched_bm25_rank": null,
+      "top1_source": "MedQuAD (treatment) - What are the treatments for Parasites - Lice - Pubic \"Crab\" Lice ?",
+      "top1_rrf_score": 0.030798,
+      "top1_dense_rank": 7,
+      "top1_bm25_rank": 3,
+      "latency_ms": 193.4643997810781
+    }
+  ],
+  "ooc_false_accepts": []
+}

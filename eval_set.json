@@ -1,0 +1,181 @@
+{
+  "note": "Auto-extracted queries are an optimistic upper bound because they match source titles. Replace or add paraphrased/symptom-only queries in 'in_corpus' for leak-free testing.",
+  "in_corpus": [
+    {
+      "query": "What causes Chronic Fatigue Syndrome (CFS) ?",
+      "expected_source": "MedQuAD (causes) - What causes Chronic Fatigue Syndrome (CFS) ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "How to diagnose Parasites - American Trypanosomiasis (also known as Ch",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Parasites - American Trypanosomiasis (also known as Ch",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "How to diagnose Parasites - Lymphatic Filariasis ?",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Parasites - Lymphatic Filariasis ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "how common is botulism?",
+      "expected_source": "MedQuAD (frequency) - how common is botulism?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Cavernous Malformation ?",
+      "expected_source": "MedQuAD (information) - What is (are) Cavernous Malformation ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Inclusion Body Myositis ?",
+      "expected_source": "MedQuAD (information) - What is (are) Inclusion Body Myositis ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Parasites - Ascariasis ?",
+      "expected_source": "MedQuAD (information) - What is (are) Parasites - Ascariasis ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Parasites - Scabies ?",
+      "expected_source": "MedQuAD (information) - What is (are) Parasites - Scabies ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Spasticity ?",
+      "expected_source": "MedQuAD (information) - What is (are) Spasticity ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "what are marine toxins?",
+      "expected_source": "MedQuAD (information) - what are marine toxins?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is the outlook for Batten Disease ?",
+      "expected_source": "MedQuAD (outlook) - What is the outlook for Batten Disease ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is the outlook for Holoprosencephaly ?",
+      "expected_source": "MedQuAD (outlook) - What is the outlook for Holoprosencephaly ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is the outlook for Post-Polio Syndrome ?",
+      "expected_source": "MedQuAD (outlook) - What is the outlook for Post-Polio Syndrome ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is the outlook for Wallenberg's Syndrome ?",
+      "expected_source": "MedQuAD (outlook) - What is the outlook for Wallenberg's Syndrome ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "How to prevent Parasites - African Trypanosomiasis (also known as Slee",
+      "expected_source": "MedQuAD (prevention) - How to prevent Parasites - African Trypanosomiasis (also known as Slee",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "How to prevent Parasites - Loiasis ?",
+      "expected_source": "MedQuAD (prevention) - How to prevent Parasites - Loiasis ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "how can patients prevent the spread of vancomycin-resistant enterococc",
+      "expected_source": "MedQuAD (prevention) - how can patients prevent the spread of vancomycin-resistant enterococc",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "what research (or clinical trials) is being done for Bell's Palsy ?",
+      "expected_source": "MedQuAD (research) - what research (or clinical trials) is being done for Bell's Palsy ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "what research (or clinical trials) is being done for Inclusion Body My",
+      "expected_source": "MedQuAD (research) - what research (or clinical trials) is being done for Inclusion Body My",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "what research (or clinical trials) is being done for Primary Lateral S",
+      "expected_source": "MedQuAD (research) - what research (or clinical trials) is being done for Primary Lateral S",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "what research (or clinical trials) is being done for Whiplash ?",
+      "expected_source": "MedQuAD (research) - what research (or clinical trials) is being done for Whiplash ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "Who is at risk for Parasites - American Trypanosomiasis (also known as",
+      "expected_source": "MedQuAD (susceptibility) - Who is at risk for Parasites - American Trypanosomiasis (also known as",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "Who is at risk for Parasites - Lymphatic Filariasis? ?",
+      "expected_source": "MedQuAD (susceptibility) - Who is at risk for Parasites - Lymphatic Filariasis? ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the symptoms of Chronic Fatigue Syndrome (CFS) ?",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Chronic Fatigue Syndrome (CFS) ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the treatments for 2009 H1N1 Flu ?",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for 2009 H1N1 Flu ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the treatments for Chapare Hemorrhagic Fever (CHHF) ?",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Chapare Hemorrhagic Fever (CHHF) ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the treatments for Inclusion Body Myositis ?",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Inclusion Body Myositis ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the treatments for Nocardiosis ?",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Nocardiosis ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the treatments for Parasites - Leishmaniasis ?",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Parasites - Leishmaniasis ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the treatments for Polymyositis ?",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Polymyositis ?",
+      "query_type": "auto_extracted"
+    }
+  ],
+  "out_of_corpus": [
+    {
+      "query": "jaundice",
+      "note": "known v1.0 boundary case (no primary chunk in first 500)"
+    },
+    {
+      "query": "how to bake sourdough bread at home",
+      "note": "non-medical"
+    },
+    {
+      "query": "difference between TCP and UDP networking",
+      "note": "non-medical"
+    },
+    {
+      "query": "stock market price to earnings ratio",
+      "note": "non-medical"
+    },
+    {
+      "query": "car brake pads squeaking when stopping",
+      "note": "non-medical"
+    },
+    {
+      "query": "best fertilizer for tomato plants",
+      "note": "non-medical"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "note": "Paraphrased/synonym queries mapped to exact current v1.0 source strings.",
+  "in_corpus": [
+    {
+      "query": "why do people develop chronic fatigue syndrome",
+      "expected_source": "MedQuAD (causes) - What causes Chronic Fatigue Syndrome (CFS) ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "what lab tests confirm Chagas disease",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Parasites - American Trypanosomiasis (also known as Ch",
+      "query_type": "synonym"
+    },
+    {
+      "query": "blood smear test for elephantiasis",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Parasites - Lymphatic Filariasis ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "how many cases of botulism occur each year",
+      "expected_source": "MedQuAD (frequency) - how common is botulism?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "intestinal roundworm infection overview",
+      "expected_source": "MedQuAD (information) - What is (are) Parasites - Ascariasis ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "what causes itchy skin rash from microscopic mites",
+      "expected_source": "MedQuAD (information) - What is (are) Parasites - Scabies ?",
+      "query_type": "symptom_description"
+    },
+    {
+      "query": "involuntary muscle stiffness and tightness",
+      "expected_source": "MedQuAD (information) - What is (are) Spasticity ?",
+      "query_type": "symptom_description"
+    },
+    {
+      "query": "poisoning from eating contaminated shellfish or reef fish",
+      "expected_source": "MedQuAD (information) - what are marine toxins?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "long term prognosis for polio survivors with new muscle weakness",
+      "expected_source": "MedQuAD (outlook) - What is the outlook for Post-Polio Syndrome ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "recovery chances after lateral medullary brainstem stroke",
+      "expected_source": "MedQuAD (outlook) - What is the outlook for Wallenberg's Syndrome ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "how to avoid tsetse fly sleeping sickness when traveling",
+      "expected_source": "MedQuAD (prevention) - How to prevent Parasites - African Trypanosomiasis (also known as Slee",
+      "query_type": "synonym"
+    },
+    {
+      "query": "preventing African eye worm bites",
+      "expected_source": "MedQuAD (prevention) - How to prevent Parasites - Loiasis ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "hospital hygiene precautions to stop VRE transmission",
+      "expected_source": "MedQuAD (prevention) - how can patients prevent the spread of vancomycin-resistant enterococc",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "signs of CFS besides severe tiredness",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Chronic Fatigue Syndrome (CFS) ?",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "antiviral medication for swine flu",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for 2009 H1N1 Flu ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "supportive care for CHHF virus",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Chapare Hemorrhagic Fever (CHHF) ?",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "can IBM muscle weakness be cured or managed",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Inclusion Body Myositis ?",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "antibiotic therapy for Nocardia bacterial infection",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Nocardiosis ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "medications used to treat sandfly leishmania infection",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Parasites - Leishmaniasis ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "options for treating inflammatory muscle disease polymyositis",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Polymyositis ?",
+      "query_type": "paraphrased"
+    }
+  ],
+  "out_of_corpus": [
+    { "query": "jaundice", "note": "known v1.0 boundary case (no primary chunk in first 500)" },
+    { "query": "how to bake sourdough bread at home", "note": "non-medical" },
+    { "query": "difference between TCP and UDP networking", "note": "non-medical" },
+    { "query": "stock market price to earnings ratio", "note": "non-medical" },
+    { "query": "car brake pads squeaking when stopping", "note": "non-medical" },
+    { "query": "best fertilizer for tomato plants", "note": "non-medical" }
+  ]
+}
