@@ -1,0 +1,174 @@
+{
+  "mode": "dense_only",
+  "collection": "medical_docs_v2",
+  "indexed_chunks": 12368,
+  "n_in_corpus": 40,
+  "n_out_of_corpus": 8,
+  "default_threshold": 1.2,
+  "metrics": {
+    "hit_at_1": 0.675,
+    "hit_at_3": 0.825,
+    "hit_at_5": 0.85,
+    "mrr": 0.7342,
+    "avg_latency_ms": 411.83,
+    "p95_latency_ms": 444.69,
+    "in_corpus_dist_mean": 0.648,
+    "in_corpus_dist_max": 1.139,
+    "ooc_dist_min": 1.391,
+    "ooc_dist_mean": 1.548
+  },
+  "by_query_type": {
+    "abbreviation": {
+      "n": 8,
+      "hit_at_1": 0.5,
+      "hit_at_3": 0.625,
+      "hit_at_5": 0.625,
+      "mrr": 0.5417
+    },
+    "locus_code": {
+      "n": 6,
+      "hit_at_1": 0.8333,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "mrr": 0.8889
+    },
+    "paraphrased": {
+      "n": 16,
+      "hit_at_1": 0.875,
+      "hit_at_3": 0.875,
+      "hit_at_5": 0.875,
+      "mrr": 0.875
+    },
+    "synonym": {
+      "n": 10,
+      "hit_at_1": 0.4,
+      "hit_at_3": 0.8,
+      "hit_at_5": 0.9,
+      "mrr": 0.57
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.8,
+      "in_pass_rate": 0.75,
+      "gated_hit3": 0.675,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 0.875
+    },
+    {
+      "threshold": 0.9,
+      "in_pass_rate": 0.825,
+      "gated_hit3": 0.75,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 0.9125
+    },
+    {
+      "threshold": 1.0,
+      "in_pass_rate": 0.975,
+      "gated_hit3": 0.8,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 0.9875
+    },
+    {
+      "threshold": 1.1,
+      "in_pass_rate": 0.975,
+      "gated_hit3": 0.825,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 0.9875
+    },
+    {
+      "threshold": 1.2,
+      "in_pass_rate": 1.0,
+      "gated_hit3": 0.825,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 1.0
+    },
+    {
+      "threshold": 1.3,
+      "in_pass_rate": 1.0,
+      "gated_hit3": 0.825,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 1.0
+    },
+    {
+      "threshold": 1.4,
+      "in_pass_rate": 1.0,
+      "gated_hit3": 0.825,
+      "ooc_refusal_rate": 0.875,
+      "balanced_accuracy": 0.9375
+    }
+  ],
+  "misses_top3": [
+    {
+      "query": "overview and resources about adopting a child",
+      "query_type": "paraphrased",
+      "expected_source": "MedQuAD (information) - Do you have information about Adoption",
+      "rank": null,
+      "top1_distance": 1.1385080814361572,
+      "matched_distance": null,
+      "top1_source": "MedQuAD (treatment) - What are the treatments for malignant migrating partial seizures of infancy ?",
+      "latency_ms": 518.507800064981
+    },
+    {
+      "query": "bleeding signs linked to PAI-1 deficiency",
+      "query_type": "abbreviation",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Plasminogen activator inhibitor type 1 deficiency ?",
+      "rank": null,
+      "top1_distance": 0.9046790599822998,
+      "matched_distance": null,
+      "top1_source": "MedQuAD (symptoms) - What are the symptoms of Factor XIII deficiency ?",
+      "latency_ms": 396.65729994885623
+    },
+    {
+      "query": "how do doctors diagnose frequent dyspepsia",
+      "query_type": "synonym",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Indigestion ?",
+      "rank": null,
+      "top1_distance": 0.9507498741149902,
+      "matched_distance": null,
+      "top1_source": "MedQuAD (exams and tests) - How to diagnose Antiphospholipid Antibody Syndrome ?",
+      "latency_ms": 409.0066000353545
+    },
+    {
+      "query": "diagnostic workup for chronic skin condition PLC",
+      "query_type": "abbreviation",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Pityriasis lichenoides chronica ?",
+      "rank": null,
+      "top1_distance": 0.9861116409301758,
+      "matched_distance": null,
+      "top1_source": "MedQuAD (symptoms) - What are the symptoms of Pityriasis lichenoides chronica ?",
+      "latency_ms": 417.7540000528097
+    },
+    {
+      "query": "inheritance pattern for HPP bone mineralization disorder",
+      "query_type": "abbreviation",
+      "expected_source": "MedQuAD (inheritance) - Is Hypophosphatasia inherited ?",
+      "rank": null,
+      "top1_distance": 0.7353269457817078,
+      "matched_distance": null,
+      "top1_source": "MedQuAD (information) - What is (are) Hypophosphatasia ?",
+      "latency_ms": 397.569099906832
+    },
+    {
+      "query": "grouping and stages of ependymoma brain tumors in children",
+      "query_type": "paraphrased",
+      "expected_source": "MedQuAD (stages) - What are the stages of Childhood Ependymoma ?",
+      "rank": null,
+      "top1_distance": 0.5095780491828918,
+      "matched_distance": null,
+      "top1_source": "MedQuAD (causes) - What causes Childhood Ependymoma ?",
+      "latency_ms": 381.18470017798245
+    },
+    {
+      "query": "how to avoid African eye worm bites while traveling",
+      "query_type": "synonym",
+      "expected_source": "MedQuAD (prevention) - How to prevent Parasites - Loiasis ?",
+      "rank": 5,
+      "top1_distance": 0.901085615158081,
+      "matched_distance": 1.029502034187317,
+      "top1_source": "MedQuAD (prevention) - How to prevent Parasites - African Trypanosomiasis (also known as Sleeping Sickness) ?",
+      "latency_ms": 374.9148000497371
+    }
+  ],
+  "ooc_false_accepts": []
+}

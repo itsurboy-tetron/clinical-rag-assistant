@@ -1,0 +1,239 @@
+{
+  "note": "Auto-extracted from 'medical_docs_v2'. Optimistic upper bound because queries mirror source titles; use eval_set_v2_hard.json for leak-free testing.",
+  "in_corpus": [
+    {
+      "query": "What causes 15q11.2 microdeletion ?",
+      "expected_source": "MedQuAD (causes) - What causes 15q11.2 microdeletion ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What causes Kidney Stones in Adults ?",
+      "expected_source": "MedQuAD (causes) - What causes Kidney Stones in Adults ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What to do for Diabetes, Heart Disease, and Stroke ?",
+      "expected_source": "MedQuAD (considerations) - What to do for Diabetes, Heart Disease, and Stroke ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "How to diagnose Dihydropyrimidine dehydrogenase deficiency ?",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Dihydropyrimidine dehydrogenase deficiency ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "How to diagnose Shingles ?",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Shingles ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "How many people are affected by Netherton syndrome ?",
+      "expected_source": "MedQuAD (frequency) - How many people are affected by Netherton syndrome ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "How many people are affected by factor XIII deficiency ?",
+      "expected_source": "MedQuAD (frequency) - How many people are affected by factor XIII deficiency ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "How many people are affected by spastic paraplegia type 2 ?",
+      "expected_source": "MedQuAD (frequency) - How many people are affected by spastic paraplegia type 2 ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the genetic changes related to Tietz syndrome ?",
+      "expected_source": "MedQuAD (genetic changes) - What are the genetic changes related to Tietz syndrome ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the genetic changes related to hystrix-like ichthyosis with deafness ?",
+      "expected_source": "MedQuAD (genetic changes) - What are the genetic changes related to hystrix-like ichthyosis with deafness ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "Do you have information about Cancer Chemotherapy",
+      "expected_source": "MedQuAD (information) - Do you have information about Cancer Chemotherapy",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Age-related Macular Degeneration ?",
+      "expected_source": "MedQuAD (information) - What is (are) Age-related Macular Degeneration ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Celiac Disease ?",
+      "expected_source": "MedQuAD (information) - What is (are) Celiac Disease ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Diabetes in Children and Teens ?",
+      "expected_source": "MedQuAD (information) - What is (are) Diabetes in Children and Teens ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Glycogen storage disease type 1B ?",
+      "expected_source": "MedQuAD (information) - What is (are) Glycogen storage disease type 1B ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Kimura disease ?",
+      "expected_source": "MedQuAD (information) - What is (are) Kimura disease ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Myoclonic epilepsy with ragged red fibers ?",
+      "expected_source": "MedQuAD (information) - What is (are) Myoclonic epilepsy with ragged red fibers ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Postural Tachycardia Syndrome ?",
+      "expected_source": "MedQuAD (information) - What is (are) Postural Tachycardia Syndrome ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is Stargardt macular degeneration ?",
+      "expected_source": "MedQuAD (information) - What is (are) Stargardt macular degeneration ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is aceruloplasminemia ?",
+      "expected_source": "MedQuAD (information) - What is (are) aceruloplasminemia ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is mitochondrial trifunctional protein deficiency ?",
+      "expected_source": "MedQuAD (information) - What is (are) mitochondrial trifunctional protein deficiency ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "Is Bilateral perisylvian polymicrogyria inherited ?",
+      "expected_source": "MedQuAD (inheritance) - Is Bilateral perisylvian polymicrogyria inherited ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "Is PDGFRA-associated chronic eosinophilic leukemia inherited ?",
+      "expected_source": "MedQuAD (inheritance) - Is PDGFRA-associated chronic eosinophilic leukemia inherited ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "Is episodic ataxia inherited ?",
+      "expected_source": "MedQuAD (inheritance) - Is episodic ataxia inherited ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "Is short-chain acyl-CoA dehydrogenase deficiency inherited ?",
+      "expected_source": "MedQuAD (inheritance) - Is short-chain acyl-CoA dehydrogenase deficiency inherited ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What is the outlook for Sturge-Weber Syndrome ?",
+      "expected_source": "MedQuAD (outlook) - What is the outlook for Sturge-Weber Syndrome ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "what research (or clinical trials) is being done for Gout ?",
+      "expected_source": "MedQuAD (research) - what research (or clinical trials) is being done for Gout ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "Who is at risk for Creating a Family Health History? ?",
+      "expected_source": "MedQuAD (susceptibility) - Who is at risk for Creating a Family Health History? ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the symptoms of Antecubital pterygium ?",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Antecubital pterygium ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the symptoms of Congenital lipoid adrenal hyperplasia ?",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Congenital lipoid adrenal hyperplasia ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the symptoms of Gastroschisis ?",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Gastroschisis ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the symptoms of La Crosse encephalitis ?",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of La Crosse encephalitis ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the symptoms of Oculocutaneous albinism type 1B ?",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Oculocutaneous albinism type 1B ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the symptoms of STING-associated vasculopathy with onset in infancy ?",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of STING-associated vasculopathy with onset in infancy ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the symptoms of White sponge nevus of cannon ?",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of White sponge nevus of cannon ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the treatments for Cole disease ?",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Cole disease ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the treatments for Huntington's Disease ?",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Huntington's Disease ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the treatments for Ohtahara Syndrome ?",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Ohtahara Syndrome ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the treatments for Thyroglossal tract cyst ?",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Thyroglossal tract cyst ?",
+      "query_type": "auto_extracted"
+    },
+    {
+      "query": "What are the treatments for essential thrombocythemia ?",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for essential thrombocythemia ?",
+      "query_type": "auto_extracted"
+    }
+  ],
+  "out_of_corpus": [
+    {
+      "query": "how to bake sourdough bread at home",
+      "note": "non-medical"
+    },
+    {
+      "query": "difference between TCP and UDP networking",
+      "note": "non-medical"
+    },
+    {
+      "query": "stock market price to earnings ratio",
+      "note": "non-medical"
+    },
+    {
+      "query": "car brake pads squeaking when stopping",
+      "note": "non-medical"
+    },
+    {
+      "query": "best fertilizer for tomato plants",
+      "note": "non-medical"
+    },
+    {
+      "query": "how to replace drywall anchors in a wall",
+      "note": "non-medical"
+    },
+    {
+      "query": "best hiking trails near Tokyo in autumn",
+      "note": "non-medical"
+    },
+    {
+      "query": "python list comprehension vs generator expression",
+      "note": "non-medical"
+    }
+  ]
+}

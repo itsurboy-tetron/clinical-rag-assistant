@@ -1,0 +1,215 @@
+{
+  "note": "40 paraphrased/synonym/abbreviation/locus-code queries across 10 qtypes mapped verbatim to medical_docs_v2. 'jaundice' removed from OOC (appears in 62 chunk bodies).",
+  "in_corpus": [
+    {
+      "query": "overview and resources about adopting a child",
+      "expected_source": "MedQuAD (information) - Do you have information about Adoption",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "overview of structural heart defects present at birth",
+      "expected_source": "MedQuAD (information) - What is (are) Congenital Heart Defects ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "rare condition affecting testosterone-producing Leydig cells in the testes",
+      "expected_source": "MedQuAD (information) - What is (are) Leydig cell hypoplasia ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "inherited progressive central vision loss starting in childhood called Stargardt",
+      "expected_source": "MedQuAD (information) - What is (are) Stargardt macular degeneration ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "clinical signs seen in patients with 16q24.3 microdeletion",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of 16q24.3 microdeletion syndrome ?",
+      "query_type": "locus_code"
+    },
+    {
+      "query": "warning signs of high blood sugar and diabetes",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Diabetes ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "signs of autoimmune muscle weakness and skin rash in kids with juvenile dermatomyositis",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Juvenile dermatomyositis ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "bleeding signs linked to PAI-1 deficiency",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Plasminogen activator inhibitor type 1 deficiency ?",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "treatment options for 17-beta-HSD3 deficiency",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for 17-beta hydroxysteroid dehydrogenase 3 deficiency ?",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "how do doctors treat Factor 5 clotting deficiency",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Factor V deficiency ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "therapy options for bone osteosarcoma and MFH tumors",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for Osteosarcoma and Malignant Fibrous Histiocytoma of Bone ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "how is autoimmune Addison disease managed and treated",
+      "expected_source": "MedQuAD (treatment) - What are the treatments for autoimmune Addison disease ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "genetic testing to confirm 17q23.1q23.2 deletion",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose 17q23.1q23.2 microdeletion syndrome ?",
+      "query_type": "locus_code"
+    },
+    {
+      "query": "which tests check a baby for heart defects present at birth",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Congenital Heart Defects ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "how do doctors diagnose frequent dyspepsia",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Indigestion ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "diagnostic workup for chronic skin condition PLC",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Pityriasis lichenoides chronica ?",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "which genes are affected in 16p11.2 deletion syndrome",
+      "expected_source": "MedQuAD (genetic changes) - What are the genetic changes related to 16p11.2 deletion syndrome ?",
+      "query_type": "locus_code"
+    },
+    {
+      "query": "gene mutations responsible for PMM2-CDG",
+      "expected_source": "MedQuAD (genetic changes) - What are the genetic changes related to PMM2-congenital disorder of glycosylation ?",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "which chromosome defect leads to 5p minus cat cry syndrome",
+      "expected_source": "MedQuAD (genetic changes) - What are the genetic changes related to cri-du-chat syndrome ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "molecular gene defect in multiple familial trichoepithelioma",
+      "expected_source": "MedQuAD (genetic changes) - What are the genetic changes related to multiple familial trichoepithelioma ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "can 18q deletion pass from parent to child",
+      "expected_source": "MedQuAD (inheritance) - Is 18q deletion syndrome inherited ?",
+      "query_type": "locus_code"
+    },
+    {
+      "query": "inheritance pattern for HPP bone mineralization disorder",
+      "expected_source": "MedQuAD (inheritance) - Is Hypophosphatasia inherited ?",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "does WAGR syndrome run in families",
+      "expected_source": "MedQuAD (inheritance) - Is WAGR syndrome inherited ?",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "how is hepatic lipase deficiency passed down in families",
+      "expected_source": "MedQuAD (inheritance) - Is hepatic lipase deficiency inherited ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "what triggers a 15q11.2 chromosomal deletion",
+      "expected_source": "MedQuAD (causes) - What causes 15q11.2 microdeletion ?",
+      "query_type": "locus_code"
+    },
+    {
+      "query": "why do people develop cramp-fasciculation muscle twitching",
+      "expected_source": "MedQuAD (causes) - What causes Cramp-fasciculation syndrome ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "why do spinal discs degenerate and break down",
+      "expected_source": "MedQuAD (causes) - What causes Intervertebral disc disease ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "underlying reason Prader-Willi syndrome happens",
+      "expected_source": "MedQuAD (causes) - What causes Prader-Willi syndrome ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "how rare is 15q24 microdeletion in the population",
+      "expected_source": "MedQuAD (frequency) - How many people are affected by 15q24 microdeletion ?",
+      "query_type": "locus_code"
+    },
+    {
+      "query": "estimated prevalence of Nakajo-Nishimura syndrome",
+      "expected_source": "MedQuAD (frequency) - How many people are affected by Nakajo-Nishimura syndrome ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "how common is CPVT heart rhythm disorder",
+      "expected_source": "MedQuAD (frequency) - How many people are affected by catecholaminergic polymorphic ventricular tachycardia ?",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "birth incidence of LCHAD fatty acid oxidation deficiency",
+      "expected_source": "MedQuAD (frequency) - How many people are affected by long-chain 3-hydroxyacyl-CoA dehydrogenase deficiency ?",
+      "query_type": "abbreviation"
+    },
+    {
+      "query": "how doctors stage AIDS-related lymphoma",
+      "expected_source": "MedQuAD (stages) - What are the stages of AIDS-Related Lymphoma ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "grouping and stages of ependymoma brain tumors in children",
+      "expected_source": "MedQuAD (stages) - What are the stages of Childhood Ependymoma ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "how is invasive skin melanoma staged",
+      "expected_source": "MedQuAD (stages) - What are the stages of Melanoma ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "staging system for kidney renal cell carcinoma",
+      "expected_source": "MedQuAD (stages) - What are the stages of Renal Cell Cancer ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "can adrenal insufficiency and Addison disease be prevented",
+      "expected_source": "MedQuAD (prevention) - How to prevent Adrenal Insufficiency and Addison's Disease ?",
+      "query_type": "paraphrased"
+    },
+    {
+      "query": "lifestyle steps to avoid fluttering or racing heartbeats",
+      "expected_source": "MedQuAD (prevention) - How to prevent Heart Palpitations ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "how to avoid African eye worm bites while traveling",
+      "expected_source": "MedQuAD (prevention) - How to prevent Parasites - Loiasis ?",
+      "query_type": "synonym"
+    },
+    {
+      "query": "reducing the chance of developing respiratory distress syndrome",
+      "expected_source": "MedQuAD (prevention) - How to prevent Respiratory Distress Syndrome ?",
+      "query_type": "paraphrased"
+    }
+  ],
+  "out_of_corpus": [
+    { "query": "how to bake sourdough bread at home", "note": "non-medical" },
+    { "query": "difference between TCP and UDP networking", "note": "non-medical" },
+    { "query": "stock market price to earnings ratio", "note": "non-medical" },
+    { "query": "car brake pads squeaking when stopping", "note": "non-medical" },
+    { "query": "best fertilizer for tomato plants", "note": "non-medical" },
+    { "query": "how to replace drywall anchors in a wall", "note": "non-medical" },
+    { "query": "best hiking trails near Tokyo in autumn", "note": "non-medical" },
+    { "query": "python list comprehension vs generator expression", "note": "non-medical" }
+  ]
+}

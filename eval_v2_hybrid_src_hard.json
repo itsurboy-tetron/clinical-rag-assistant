@@ -1,0 +1,230 @@
+{
+  "mode": "hybrid_rrf_with_source_sw_d1_b1",
+  "collection": "medical_docs_v2",
+  "indexed_chunks": 12368,
+  "n_in_corpus": 40,
+  "n_out_of_corpus": 8,
+  "default_threshold": 1.2,
+  "rrf_k": 60,
+  "candidate_k": 20,
+  "dense_weight": 1.0,
+  "bm25_weight": 1.0,
+  "include_source_in_bm25": true,
+  "use_stopwords": true,
+  "metrics": {
+    "hit_at_1": 0.6,
+    "hit_at_3": 0.8,
+    "hit_at_5": 0.875,
+    "mrr": 0.6967,
+    "avg_latency_ms": 263.75,
+    "p95_latency_ms": 415.87,
+    "in_corpus_dist_mean": 0.648,
+    "in_corpus_dist_max": 1.139,
+    "ooc_dist_min": 1.391,
+    "ooc_dist_mean": 1.548
+  },
+  "by_query_type": {
+    "abbreviation": {
+      "n": 8,
+      "hit_at_1": 0.375,
+      "hit_at_3": 0.625,
+      "hit_at_5": 0.75,
+      "mrr": 0.4896
+    },
+    "locus_code": {
+      "n": 6,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "mrr": 1.0
+    },
+    "paraphrased": {
+      "n": 16,
+      "hit_at_1": 0.75,
+      "hit_at_3": 0.875,
+      "hit_at_5": 0.9375,
+      "mrr": 0.8146
+    },
+    "synonym": {
+      "n": 10,
+      "hit_at_1": 0.3,
+      "hit_at_3": 0.7,
+      "hit_at_5": 0.8,
+      "mrr": 0.4917
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.8,
+      "in_pass_rate": 0.75,
+      "gated_hit3": 0.675,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 0.875
+    },
+    {
+      "threshold": 0.9,
+      "in_pass_rate": 0.825,
+      "gated_hit3": 0.75,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 0.9125
+    },
+    {
+      "threshold": 1.0,
+      "in_pass_rate": 0.975,
+      "gated_hit3": 0.8,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 0.9875
+    },
+    {
+      "threshold": 1.1,
+      "in_pass_rate": 0.975,
+      "gated_hit3": 0.8,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 0.9875
+    },
+    {
+      "threshold": 1.2,
+      "in_pass_rate": 1.0,
+      "gated_hit3": 0.8,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 1.0
+    },
+    {
+      "threshold": 1.3,
+      "in_pass_rate": 1.0,
+      "gated_hit3": 0.8,
+      "ooc_refusal_rate": 1.0,
+      "balanced_accuracy": 1.0
+    },
+    {
+      "threshold": 1.4,
+      "in_pass_rate": 1.0,
+      "gated_hit3": 0.8,
+      "ooc_refusal_rate": 0.875,
+      "balanced_accuracy": 0.9375
+    }
+  ],
+  "misses_top3": [
+    {
+      "query": "overview and resources about adopting a child",
+      "query_type": "paraphrased",
+      "expected_source": "MedQuAD (information) - Do you have information about Adoption",
+      "rank": null,
+      "top1_distance": 1.1385080814361572,
+      "matched_dense_dist": null,
+      "matched_dense_pool_rank": null,
+      "matched_bm25_pool_rank": null,
+      "top1_source": "MedQuAD (treatment) - What are the treatments for congenital hemidysplasia with ichthyosiform erythroderma and limb defects ?",
+      "top1_rrf_score": 0.028191,
+      "top1_dense_rank": 9,
+      "top1_bm25_rank": 13,
+      "latency_ms": 370.7741000689566
+    },
+    {
+      "query": "warning signs of high blood sugar and diabetes",
+      "query_type": "synonym",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Diabetes ?",
+      "rank": null,
+      "top1_distance": 0.5783354640007019,
+      "matched_dense_dist": null,
+      "matched_dense_pool_rank": 3,
+      "matched_bm25_pool_rank": null,
+      "top1_source": "MedQuAD (information) - What is (are) type 1 diabetes ?",
+      "top1_rrf_score": 0.031545,
+      "top1_dense_rank": 1,
+      "top1_bm25_rank": 6,
+      "latency_ms": 311.4569999743253
+    },
+    {
+      "query": "bleeding signs linked to PAI-1 deficiency",
+      "query_type": "abbreviation",
+      "expected_source": "MedQuAD (symptoms) - What are the symptoms of Plasminogen activator inhibitor type 1 deficiency ?",
+      "rank": null,
+      "top1_distance": 0.9046790599822998,
+      "matched_dense_dist": null,
+      "matched_dense_pool_rank": 13,
+      "matched_bm25_pool_rank": 16,
+      "top1_source": "MedQuAD (symptoms) - What are the symptoms of Factor XIII deficiency ?",
+      "top1_rrf_score": 0.032018,
+      "top1_dense_rank": 1,
+      "top1_bm25_rank": 4,
+      "latency_ms": 492.04859999008477
+    },
+    {
+      "query": "how do doctors diagnose frequent dyspepsia",
+      "query_type": "synonym",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Indigestion ?",
+      "rank": null,
+      "top1_distance": 0.9507498741149902,
+      "matched_dense_dist": null,
+      "matched_dense_pool_rank": null,
+      "matched_bm25_pool_rank": 3,
+      "top1_source": "MedQuAD (exams and tests) - How to diagnose Antiphospholipid Antibody Syndrome ?",
+      "top1_rrf_score": 0.016393,
+      "top1_dense_rank": 1,
+      "top1_bm25_rank": null,
+      "latency_ms": 217.51440013758838
+    },
+    {
+      "query": "diagnostic workup for chronic skin condition PLC",
+      "query_type": "abbreviation",
+      "expected_source": "MedQuAD (exams and tests) - How to diagnose Pityriasis lichenoides chronica ?",
+      "rank": null,
+      "top1_distance": 0.9861116409301758,
+      "matched_dense_dist": null,
+      "matched_dense_pool_rank": null,
+      "matched_bm25_pool_rank": null,
+      "top1_source": "MedQuAD (symptoms) - What are the symptoms of Pityriasis lichenoides chronica ?",
+      "top1_rrf_score": 0.032787,
+      "top1_dense_rank": 1,
+      "top1_bm25_rank": 1,
+      "latency_ms": 245.721299899742
+    },
+    {
+      "query": "inheritance pattern for HPP bone mineralization disorder",
+      "query_type": "abbreviation",
+      "expected_source": "MedQuAD (inheritance) - Is Hypophosphatasia inherited ?",
+      "rank": 4,
+      "top1_distance": 0.7353269457817078,
+      "matched_dense_dist": 0.9633705019950867,
+      "matched_dense_pool_rank": 20,
+      "matched_bm25_pool_rank": 2,
+      "top1_source": "MedQuAD (causes) - What causes Hypophosphatasia ?",
+      "top1_rrf_score": 0.032266,
+      "top1_dense_rank": 3,
+      "top1_bm25_rank": 1,
+      "latency_ms": 221.02859988808632
+    },
+    {
+      "query": "grouping and stages of ependymoma brain tumors in children",
+      "query_type": "paraphrased",
+      "expected_source": "MedQuAD (stages) - What are the stages of Childhood Ependymoma ?",
+      "rank": 5,
+      "top1_distance": 0.5095780491828918,
+      "matched_dense_dist": 0.6755034923553467,
+      "matched_dense_pool_rank": 7,
+      "matched_bm25_pool_rank": 4,
+      "top1_source": "MedQuAD (causes) - What causes Childhood Ependymoma ?",
+      "top1_rrf_score": 0.032266,
+      "top1_dense_rank": 1,
+      "top1_bm25_rank": 3,
+      "latency_ms": 282.82409999519587
+    },
+    {
+      "query": "how to avoid African eye worm bites while traveling",
+      "query_type": "synonym",
+      "expected_source": "MedQuAD (prevention) - How to prevent Parasites - Loiasis ?",
+      "rank": 4,
+      "top1_distance": 0.901085615158081,
+      "matched_dense_dist": 1.029502034187317,
+      "matched_dense_pool_rank": 5,
+      "matched_bm25_pool_rank": 9,
+      "top1_source": "MedQuAD (prevention) - How to prevent Parasites - African Trypanosomiasis (also known as Sleeping Sickness) ?",
+      "top1_rrf_score": 0.032522,
+      "top1_dense_rank": 2,
+      "top1_bm25_rank": 1,
+      "latency_ms": 351.8822998739779
+    }
+  ],
+  "ooc_false_accepts": []
+}
